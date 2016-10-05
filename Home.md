@@ -9,5 +9,5 @@ The UI features:
 - zoom (and other controls)
 - a hidden 'working' canvas element
 
-
+![](https://raw.githubusercontent.com/seanbrookes/canvas-cropper/master/documentation/images/crop-ui.png)
 
